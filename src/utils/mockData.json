@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "title": "Red Notice",
+    "year": 2021,
+    "rating": 6.3,
+    "duration": "1h 58m",
+    "genre": ["Action", "Comedy"],
+    "image": "https://image.tmdb.org/t/p/w500/lAXONuqg41NwUMuzMiFvicDET9Y.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/8Y43POKjjKDGI9MH89NW0NAzzp8.jpg",
+    "description": "An FBI profiler pursues the world's most wanted art thief."
+  },
+  {
+    "id": 2,
+    "title": "Extraction 2",
+    "year": 2023,
+    "rating": 7.0,
+    "duration": "2h 2m",
+    "genre": ["Action", "Thriller"],
+    "image": "https://image.tmdb.org/t/p/w500/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/eefJz2u7ECLbQbQvNnV4Z2O7aHc.jpg",
+    "description": "Tyler Rake returns for another high-risk mission."
+  },
+  {
+    "id": 3,
+    "title": "The Gray Man",
+    "year": 2022,
+    "rating": 6.5,
+    "duration": "2h 9m",
+    "genre": ["Action", "Spy"],
+    "image": "https://image.tmdb.org/t/p/w500/8cXbitsS6dWQ5gfMTZdorpAAzEH.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/3CxUndGhUcZdt1Zggjdb2HkLLQX.jpg",
+    "description": "A CIA operative becomes a target after uncovering secrets."
+  },
+  {
+    "id": 4,
+    "title": "Bird Box",
+    "year": 2018,
+    "rating": 6.6,
+    "duration": "2h 4m",
+    "genre": ["Horror", "Thriller"],
+    "image": "https://image.tmdb.org/t/p/w500/rGfGfgL2pEPCfhIvqHXieXFn7gp.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+    "description": "A mysterious force drives the population to suicide."
+  },
+  {
+    "id": 5,
+    "title": "Army of the Dead",
+    "year": 2021,
+    "rating": 5.8,
+    "duration": "2h 28m",
+    "genre": ["Zombie", "Action"],
+    "image": "https://image.tmdb.org/t/p/w500/z8CExJekGrEThbpMXAmCFvvgoJR.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/9WlJFhOSCPnaaSmsrv0B4zA8iUb.jpg",
+    "description": "Mercenaries attempt a heist during a zombie outbreak in Las Vegas."
+  },
+  {
+    "id": 6,
+    "title": "6 Underground",
+    "year": 2019,
+    "rating": 6.1,
+    "duration": "2h 7m",
+    "genre": ["Action"],
+    "image": "https://image.tmdb.org/t/p/w500/lnWkyG3LLgbbrIEeyl5mK5VRFe4.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/yAaf4ybTENKPicqzsAoW6Emxrag.jpg",
+    "description": "Six billionaires fake their deaths to form a vigilante squad."
+  },
+  {
+    "id": 7,
+    "title": "The Witcher",
+    "year": 2019,
+    "rating": 8.0,
+    "duration": "Series",
+    "genre": ["Fantasy", "Adventure"],
+    "image": "https://image.tmdb.org/t/p/w500/7vjaCdMw15FEbXyLQTVa04URsPm.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/foGkPxpw9h8zln81j63mix5B7m8.jpg",
+    "description": "A monster hunter struggles to find his place in the world."
+  },
+  {
+    "id": 8,
+    "title": "Stranger Things",
+    "year": 2016,
+    "rating": 8.7,
+    "duration": "Series",
+    "genre": ["Sci-Fi", "Drama"],
+    "image": "https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/56v2KjBlU4XaOv9rVYEQypROD7P.jpg",
+    "description": "Kids uncover supernatural mysteries in their small town."
+  },
+  {
+    "id": 9,
+    "title": "Money Heist",
+    "year": 2017,
+    "rating": 8.2,
+    "duration": "Series",
+    "genre": ["Crime", "Thriller"],
+    "image": "https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/9Aq3SRA5YB5f8P7dOQ0X0w3SgXf.jpg",
+    "description": "A criminal mastermind plans the biggest heist in history."
+  },
+  {
+    "id": 10,
+    "title": "Wednesday",
+    "year": 2022,
+    "rating": 8.1,
+    "duration": "Series",
+    "genre": ["Mystery", "Comedy"],
+    "image": "https://image.tmdb.org/t/p/w500/9PFonBhy4cQy7Jz20NpMygczOkv.jpg",
+    "banner": "https://image.tmdb.org/t/p/original/iHSwvRVsRyxpX7FE7GbviaDvgGZ.jpg",
+    "description": "Wednesday Addams investigates a supernatural mystery."
+  }
+]
